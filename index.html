@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Alinsa Continua — Empowering Young Girls</title>
+  <meta name="description" content="Alinsa Continua is a non-profit empowering young girls through dignity, support, and mentorship." />
+  
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Header / Nav -->
+  <header class="site-header" id="top">
+    <div class="container nav">
+      <a href="#top" class="brand">
+  <img src="assets/media/logo-placeholder.svg" alt="Alinsa Continua" class="brand__logo" />
+        <span class="brand__text">Alinsa Continua</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#home">Home</a>
+        <a href="#who">Who We Are</a>
+        <a href="#support">Support Us</a>
+        <a href="#events">Events</a>
+        <a href="#news">News</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a href="#support" class="btn btn--donate">Donate</a>
+      <button class="nav__toggle" aria-label="Toggle Menu">
+        <span class="material-symbols-rounded">menu</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home" aria-labelledby="hero-title">
+    <div class="container hero__inner">
+      <h1 id="hero-title">Empowering Young Girls</h1>
+      <p class="hero__tag">Through dignity, support, and mentorship.</p>
+      <div class="hero__actions">
+        <a class="btn" href="#support">Support Us</a>
+        <a class="btn" href="#who">Learn More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pillars -->
+  <section class="section" id="pillars" aria-labelledby="pillars-title">
+    <div class="container">
+      <h2 id="pillars-title" class="section__title">Our Pillars</h2>
+      <div class="grid pillars">
+        <article class="card card--pillar">
+          <div class="card__icon"><span class="material-symbols-rounded">emoji_objects</span></div>
+          <h3 class="card__title">Empowerment</h3>
+          <p class="card__text">Providing sanitary towels to ensure girls don’t miss school and feel confident.</p>
+        </article>
+        <article class="card card--pillar">
+          <div class="card__icon"><span class="material-symbols-rounded">diversity_3</span></div>
+          <h3 class="card__title">Mentorship</h3>
+          <p class="card__text">Guiding young girls to become future leaders through dedicated mentorship programs.</p>
+        </article>
+        <article class="card card--pillar">
+          <div class="card__icon"><span class="material-symbols-rounded">groups_3</span></div>
+          <h3 class="card__title">Community</h3>
+          <p class="card__text">Building a supportive network where girls feel safe, valued, and understood.</p>
+        </article>
+      </div>
+      <p class="note">A heartfelt thank you to all our volunteers and supporters who make our work possible.</p>
+    </div>
+  </section>
+
+  <!-- Who We Are -->
+  <section class="section section--soft" id="who" aria-labelledby="who-title">
+    <div class="container">
+      <h2 id="who-title" class="section__title">Who We Are</h2>
+      <div class="grid about">
+        <div class="about__text">
+          <h3>Our Story</h3>
+          <p>Alinsa Continua, a registered non-profit organisation, is dedicated to empowering young girls. The name Alinsa Continua, meaning "women empowerment", embraces the strength, resilience, and power of women.</p>
+          <h3>Mission & Vision</h3>
+          <p><strong>Mission:</strong> To empower young girls through the distribution of sanitary towels and comprehensive mentorship programs, ensuring they have the dignity and support to succeed.</p>
+          <p><strong>Vision:</strong> A world where every young girl has the resources and confidence to reach her full potential.</p>
+        </div>
+      </div>
+              <div>
+                <h4 class="card__title">In Person</h4>
+                <p>Johannesburg (address provided upon request).</p>
+              </div>
+  <section class="section" id="support" aria-labelledby="support-title">
+    <div class="container">
+      <h2 id="support-title" class="section__title">Support Us</h2>
+
+      <div class="grid support">
+        <div class="support__left">
+          <h3>Join Our Mission</h3>
+          <article class="card card--inline">
+            <div class="card__icon"><span class="material-symbols-rounded">volunteer_activism</span></div>
+            <div>
+              <h4 class="card__title">Volunteer</h4>
+              <p>Thank you for your invaluable contribution — your energy and dedication keeps us going!</p>
+            </div>
+          </article>
+          <article class="card card--inline">
+            <div class="card__icon"><span class="material-symbols-rounded">loyalty</span></div>
+            <div>
+              <h4 class="card__title">Fundraise</h4>
+              <p>Help us raise funds through creative activities like muffin sales, braai plates, and T-shirt sales. Every contribution makes a difference.</p>
+            </div>
+          </article>
+
+          <form class="form" id="enquiry-form" novalidate>
+            <h4>Send an Enquiry</h4>
+            <div class="form__row">
+              <label for="enq-name">Name</label>
+              <input id="enq-name" name="name" type="text" placeholder="Your name" required />
+            </div>
+            <div class="form__row">
+              <label for="enq-email">Email</label>
+              <input id="enq-email" name="email" type="email" placeholder="you@example.com" required />
+            </div>
+            <div class="form__row">
+              <label for="enq-msg">Message</label>
+              <textarea id="enq-msg" name="message" rows="4" placeholder="How can we help?" required></textarea>
+            </div>
+            <button class="btn" type="submit">Send Message</button>
+          </form>
+        </div>
+
+        <div class="support__right">
+          <h3>Ways You Can Donate</h3>
+          <div class="stack">
+            <article class="card card--donate">
+              <div class="card__icon"><span class="material-symbols-rounded">location_on</span></div>
+              <div>
+                <h4 class="card__title">In Person</h4>
+                <p>Mangaung & Johannesburg (address provided upon request).</p>
+              </div>
+            </article>
+            <article class="card card--donate">
+              <div class="card__icon"><span class="material-symbols-rounded">call</span></div>
+              <div>
+                <h4 class="card__title">Over the Phone</h4>
+                <p>Ketelo: 065 826 5171<br/>Thabiso: 073 556 9950</p>
+              </div>
+            </article>
+            <article class="card card--donate">
+              <div class="card__icon"><span class="material-symbols-rounded">mail</span></div>
+              <div>
+                <h4 class="card__title">By Email</h4>
+                <p>Katlego: 065 826 7821<br/>Thabiso: 073 556 98752</p>
+              </div>
+            </article>
+            <article class="card card--donate">
+              <div class="card__icon"><span class="material-symbols-rounded">account_balance</span></div>
+              <div>
+                <h4 class="card__title">Direct Deposit</h4>
+                <p><strong>Bank Name:</strong> [xxxx] • <strong>Acc No:</strong> [xxxxxxxxxx] • <strong>Branch:</strong> [xxxx]</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Events -->
+  <section class="section section--soft" id="events" aria-labelledby="events-title">
+    <div class="container">
+      <h2 id="events-title" class="section__title">Events</h2>
+  <div class="grid cards-3" aria-label="Upcoming and recent events">
+        <article class="event card card--event">
+          <img src="assets/media/event1.png" alt="Sanitary Drive at UFS" class="card__img" />
+          <div class="card__body">
+            <div class="meta">28 Oct 2025</div>
+            <h3 class="card__title">Sanitary Drive at UFS</h3>
+            <p>A successful drive collecting sanitary products for local schools.</p>
+            <a class="link" href="#support">Join an Event</a>
+          </div>
+        </article>
+        <article class="event card card--event">
+          <img src="assets/media/event2.png" alt="Mentorship Workshop" class="card__img" />
+          <div class="card__body">
+            <div class="meta">15 Oct 2025</div>
+            <h3 class="card__title">Mentorship Workshop</h3>
+            <p>Empowering girls and cultivating young leaders.</p>
+            <a class="link" href="#support">Join an Event</a>
+          </div>
+        </article>
+        <article class="event card card--event">
+          <img src="assets/media/event3.png" alt="Community Fundraiser Braai" class="card__img" />
+          <div class="card__body">
+            <div class="meta">30 Sep 2025</div>
+            <h3 class="card__title">Community Fundraiser Braai</h3>
+            <p>A fun day of food and community to raise vital funds.</p>
+            <a class="link" href="#support">Join an Event</a>
+          </div>
+        </article>
+        <article class="event card card--event">
+          <img src="assets/media/event4.png" alt="School Outreach" class="card__img" />
+          <div class="card__body">
+            <div class="meta">14 Sep 2025</div>
+            <h3 class="card__title">School Outreach</h3>
+            <p>Visiting schools to distribute supplies and share mentorship resources.</p>
+            <a class="link" href="#support">Join an Event</a>
+          </div>
+        </article>
+        <article class="event card card--event">
+          <img src="assets/media/event5.png" alt="Health & Wellness Talk" class="card__img" />
+          <div class="card__body">
+            <div class="meta">25 Aug 2025</div>
+            <h3 class="card__title">Health & Wellness Talk</h3>
+            <p>Community session on wellness and dignity with local partners.</p>
+            <a class="link" href="#support">Join an Event</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section class="section" id="news" aria-labelledby="news-title">
+    <div class="container">
+      <h2 id="news-title" class="section__title">News & Announcements</h2>
+
+      <div class="stack news">
+        <article class="card card--news">
+          <img src="assets/media/partnerships.jpg" alt="New Partnership" class="card__thumb" />
+          <div class="card__body">
+            <div class="meta">18 Dec 2023</div>
+            <h3 class="card__title">New Partnership with Local Businesses</h3>
+            <p>We’re thrilled to announce new partnerships to expand our reach and support more girls in the community.</p>
+          </div>
+        </article>
+        <article class="card card--news">
+          <img src="assets/media/volunteer.png" alt="Volunteers Appreciation Day" class="card__thumb" />
+          <div class="card__body">
+            <div class="meta">10 Nov 2023</div>
+            <h3 class="card__title">Volunteer Appreciation Day</h3>
+            <p>Celebrating the incredible individuals who dedicate their time and hearts to our cause. Thank you!</p>
+          </div>
+        </article>
+
+        <div class="pagination" role="navigation" aria-label="News pagination">
+          <button class="btn btn--ghost" disabled>1</button>
+          <button class="btn btn--ghost">2</button>
+          <button class="btn btn--ghost">3</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section section--soft" id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <h2 id="contact-title" class="section__title">Contact Us</h2>
+
+      <div class="grid contact">
+        <div class="contact__info">
+          <h3>Get In Touch</h3>
+          <p>Johannesburg, South Africa</p>
+          <ul class="contact__list">
+            <li><span class="material-symbols-rounded">call</span> Katlego Lepheku: 065 826 7821</li>
+            <li><span class="material-symbols-rounded">call</span> Thabiso Mofokeng: 073 556 98752</li>
+            <li><span class="material-symbols-rounded">mail</span> <a href="mailto:alinsacontinua@gmail.com">alinsacontinua@gmail.com</a></li>
+          </ul>
+          <div class="socials" aria-label="Social media">
+            <a href="#" aria-label="Facebook" class="social"><span class="material-symbols-rounded">public</span></a>
+            <a href="#" aria-label="Twitter" class="social"><span class="material-symbols-rounded">public</span></a>
+            <a href="#" aria-label="Instagram" class="social"><span class="material-symbols-rounded">public</span></a>
+          </div>
+        </div>
+
+        <form class="form" id="contact-form" novalidate>
+          <h3>Contact Form</h3>
+          <div class="form__row">
+            <label for="c-name">Name</label>
+            <input id="c-name" name="name" type="text" placeholder="Your name" required />
+          </div>
+          <div class="form__row">
+            <label for="c-email">Email</label>
+            <input id="c-email" name="email" type="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form__row">
+            <label for="c-msg">Message</label>
+            <textarea id="c-msg" name="message" rows="5" placeholder="Write your message" required></textarea>
+          </div>
+          <button class="btn" type="submit">Submit</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer__inner">
+      <div class="footer__brand">Alinsa Continua</div>
+      <div class="footer__meta">
+        <p>Johannesburg, South Africa</p>
+        <p><a href="mailto:alinsacontinua@gmail.com">alinsacontinua@gmail.com</a></p>
+      </div>
+      <div class="footer__copy">Site built by Feroza Chishty • <a href="mailto:feroza.chishty@umuzi.org">feroza.chishty@umuzi.org</a></div>
+    </div>
+  </footer>
+
+  <!-- Toast / Snackbar -->
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
